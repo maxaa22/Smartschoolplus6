@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ua.smartschool.plus'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ua.smartschool.plus'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
+    sourceSets { main { assets.srcDirs = ['../../www-assets'] } }
+}
