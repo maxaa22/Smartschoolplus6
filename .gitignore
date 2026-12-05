@@ -1,0 +1,5 @@
+app/www-assets/
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+*.apk
